@@ -1,0 +1,34 @@
+REAL-WORLD SCANNED MATERIALS AND ENVIRONMENT
+All Poly Haven assets included here are CC0 (https://polyhaven.com/en/license).
+Representative physical samples only; not measured scans of the school itself.
+4K source JPEGs were downloaded from the Poly Haven file API and source MD5 verified,
+then transcoded to WebP. The 2K/1K options are Lanczos-downsampled variants.
+Only runtime texture sizes are included here.
+
+paving: https://polyhaven.com/a/concrete_tiles_02
+    1.825 m square scan; albedo adapted slightly toward cool-neutral grey.
+asphalt: https://polyhaven.com/a/asphalt_03
+    2.05 m square scan; albedo lightly neutralized toward cool charcoal.
+grass: https://polyhaven.com/a/grass_ground
+    2.51 m square scan; seasonal green correction preserves scan microstructure.
+indoorTile: https://polyhaven.com/a/floor_tiles_08
+    1.5 m square scan; albedo adapted toward light neutral grey-beige.
+poolTile: https://polyhaven.com/a/rounded_square_tiled_wall
+    2.0 m square scan; albedo adapted toward light neutral grey-white.
+wood: https://polyhaven.com/a/oak_wood_planks
+    1.2 m square scan; slight desaturation.
+sky: https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+
+Tennis court coating: original procedural acrylic texture authored for this model,
+not a photograph or 3D scan of the school. 4096x4096 base colour, lower device tiers.
+
+Sky detail, 2026-12-26. Poly Haven, Kloofendal 38d Partly Cloudy (Pure Sky), CC0.
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_38d_partly_cloudy_puresky_4k.hdr
+Verified source MD5 f0e9e19f824767c92f36d2af7ae605b8.
+daylight-4k.webp contains the 4096 x 1280 visible region in a custom log-radiance encoding.
+daylight-2k.webp is the matching 2048 x 640 mobile version.
+campus-light.webp and campus-light-mobile.webp are original, twelve-layer
+estimates of indirect light from the geometry of this game.
+sky.hdr is the compact lighting probe of the same scene. This sky is a lighting
+reference and NOT a photograph of Chongqing or the campus.

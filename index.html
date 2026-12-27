@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#202c2a">
+<title>回到一实 · 重庆市第一实验中学校三维校园漫游</title>
+<meta name="description" content="校友赠校作品。走过林荫道，推开教室门，回到记忆中的一实。参考公开影像创作，非实地测绘。">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<style>
+#loading .gift{margin:0;line-height:1.8;text-align:center;color:#f0e1cacc;font-size:13px;letter-spacing:.055em}
+.modal .gift{font-size:12px;color:#6c645c;border-top:1px solid #2431291c;margin:12px 0 3px;padding:12px 0 0}
+@media (max-height:412px){#loading:has(.gift){gap:10px}}
+</style>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="./campus-SPWMOUAB.js">
+<link rel="modulepreload" href="./c-UYPDVOER.js">
+<link rel="modulepreload" href="./c-JGWGMVRW.js">
+</head>
+<body>
+<main id="viewport" aria-label="重庆一实三维校园"></main>
+<div id="graphics" role="status" hidden>
+  <strong id="graphicsTitle">正在恢复画面</strong><span id="graphicsText">校园还在原处</span>
+  <button id="restartGraphics" hidden>重新载入，清除临时笔迹</button>
+</div>
+<aside id="writing" hidden aria-label="在黑板上写画">
+  <div id="chalkTools" role="group" aria-label="粉笔与板擦">
+   <div class="pieces">
+    <button data-chalk="0" aria-label="白色粉笔" title="白色粉笔　1" style="--chalk:#fff9de" aria-pressed="true"></button>
+    <button data-chalk="1" aria-label="黄色粉笔" title="黄色粉笔　2" style="--chalk:#ffdc82" aria-pressed="false"></button>
+    <button data-chalk="2" aria-label="蓝色粉笔" title="蓝色粉笔　3" style="--chalk:#a0e3e8" aria-pressed="false"></button>
+    <button data-chalk="3" aria-label="粉色粉笔" title="粉色粉笔　4" style="--chalk:#f9a392" aria-pressed="false"></button>
+    <button data-chalk="4" aria-label="板擦" title="板擦　E" aria-pressed="false">板擦</button>
+   </div>
+   <div class="return">
+    <button id="chalkUndo" title="撤销上一步">撤销</button><button id="chalkClean">擦净</button>
+    <button id="chalkLesson">原板书</button><button id="chalkReturn" title="放下粉笔，回到原位　Esc">放下</button>
+   </div>
+  </div>
+  <div class="writing-tip">拖动写画　·　刷新或关闭页面会清除笔迹</div>
+</aside>
+<div id="loading" role="status"><div class="load-title">一实</div><strong>回到校园</strong><div class="gift">重庆市第一实验中学校<br>校友赠校作品 · 三维漫游体验版</div><span id="progress">准备天光与树影</span><div class="line"></div><button id="retry" hidden onclick="location.reload()">重新载入</button></div>
+<header>
+ <div class="identity"><span class="seal">一实</span><div><span class="place" id="viewName">红砖广场</span><small>重庆市第一实验中学校</small></div></div>
+ <nav aria-label="漫游操作">
+   <label class="choose"><svg viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg><span>去往</span><b>⌄</b>
+    <select id="viewpoints" aria-label="选择去往地点">
+     <option value="">去往…</option>
+     <optgroup label="走到物件前">
+      <option value="try-chalk">教室 · 拿起粉笔</option><option value="try-sit">教室 · 回到课桌</option>
+      <option value="try-tank">讲台 · 浮力实验</option><option value="try-slide">讲台 · 切换课件</option>
+      <option value="try-sash">窗边 · 打开窗扇</option><option value="try-read">图书馆 · 读一封信</option>
+      <option value="try-splash">游泳馆 · 拨动池水</option><option value="try-clock">游泳馆 · 池边计时</option>
+      <option value="try-audience">礼堂 · 坐下看舞台</option><option value="try-drama">舞台 · 开合幕布</option>
+      <option value="try-basket">篮球馆 · 投一次罚球</option>
+     </optgroup>
+     <optgroup label="校园风景">
+      <option value="ming">明远教学楼</option>
+      <option value="square">红砖广场</option><option value="wall">白柱景墙</option><option value="avenue">林荫弯道</option><option value="terrace">教学楼阶梯</option><option value="libraryLawn">图书馆前草地</option><option value="librarySteps">图书馆台阶</option><option value="garden">草坪环道</option><option value="arts">艺术楼</option><option value="hallLawn">礼堂前草带</option><option value="hall">三乐大礼堂</option><option value="track">运动场</option><option value="stadium">运动场看台</option><option value="kick">球门前</option><option value="basketball">篮球场</option><option value="smalltrack">小操场</option><option value="tennis">网球场</option><option value="tennisDetail">网柱旁</option><option value="aerial">近景航拍</option>
+     </optgroup>
+     <optgroup label="走到门前 · 模型入口">
+      <option value="door-classroom">日常教室门前</option><option value="door-studio">美术教室门前</option><option value="door-seminar">研讨教室门前</option><option value="door-library">图书馆门前</option><option value="door-pool">游泳馆门前</option><option value="door-art">艺术大厅门前</option><option value="door-hall">礼堂门前</option><option value="door-gym">篮球馆门前</option><option value="door-lobby">公共大厅门前</option><option value="door-common">休息室门前</option>
+     </optgroup>
+     <optgroup label="直接走进 · 代表性室内">
+      <option value="classroom">日常教室</option><option value="studio">美术教室</option><option value="seminar">研讨教室</option><option value="library">缙麓图书馆</option><option value="pool">恒温游泳馆</option><option value="art">艺术大厅</option><option value="auditorium">三乐大礼堂内</option><option value="gym">篮球馆</option><option value="lobby">公共大厅</option><option value="common">课间休息室</option>
+     </optgroup>
+    </select>
+   </label>
+   <label class="choose guide" id="foot" title="步行找门"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16 7.5 13.6 14 8 16.5 10.4 10Z"/></svg><span>引路</span>
+    <select id="footpath" aria-label="步行引导，沿模型步道找门">
+     <option value="">沿路走到…</option><option value="nearest">就近找一扇门</option>
+     <optgroup label="只指向模型入口">
+      <option value="classroom">日常教室</option><option value="seminar">研讨教室</option><option value="studio">美术教室</option>
+      <option value="library">缙麓图书馆</option><option value="pool">恒温游泳馆</option><option value="art">艺术大厅</option>
+      <option value="hall">三乐大礼堂</option><option value="gym">篮球馆</option><option value="lobby">公共大厅</option><option value="common">课间休息室</option>
+     </optgroup>
+    </select>
+   </label>
+   <button id="orbit">俯瞰</button><button id="walk" hidden>漫步</button>
+   <button id="sound" class="icon" title="开启环境声" aria-label="开启环境声"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="silent" d="m16 10 5 5m-5 0 5-5"/><path class="hear" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+   <button id="fullscreen" class="icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+   <button id="info" class="icon" title="漫游说明与设置" aria-label="漫游说明与设置"><svg viewBox="0 0 24 24"><path d="M4 6h4m4 0h8M4 12h9m4 0h3M4 18h2m4 0h10"/><circle cx="10" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></button>
+ </nav>
+</header>
+<div id="trail" hidden>
+ <svg viewBox="0 0 24 24" id="needle"><path d="M12 2.2 20 20L12 16.4 4 20Z"/></svg>
+ <span id="destination" role="status">步行引导</span>
+ <button id="endTrail" title="结束引导" aria-label="结束引导">×</button>
+</div>
+<div id="reticle" aria-hidden="true"></div>
+<div id="interaction" hidden>
+  <span id="doorName">门</span>
+  <button id="doorAction">开门</button><button id="doorEnter" hidden>进入</button>
+  <span id="doorNotice" role="status" aria-live="polite" hidden></span>
+</div>
+<div id="object" hidden><button id="act"></button><button id="standUp" hidden>起身</button></div>
+<div id="toast" role="status" hidden></div>
+<div id="controls" hidden><div id="stick"></div></div>
+<div class="caption"><span id="viewHint"></span></div>
+<dialog id="details"><div class="modal">
+ <div class="heading"><h2>漫游设置</h2><button id="closeInfo" aria-label="返回漫游">×</button></div>
+ <p id="how"></p>
+ <div class="options">
+  <button id="reset">回到起点</button><button id="capture">隐藏界面</button><button id="lock">鼠标环视</button>
+ </div>
+ <div class="memory">
+  <div><strong>记住一个地方</strong><small id="memoryText">只保存在这个浏览器</small></div>
+  <button id="putMemory">记住这里</button><button id="getMemory" hidden>回去</button><button id="forgetMemory" title="删除记住的位置" aria-label="删除记住的位置" hidden>×</button>
+ </div>
+ <label class="setting">画质<select id="quality" aria-label="画质"><option value="auto">自动</option><option value="detail">高清</option><option value="smooth">流畅</option></select></label>
+ <label class="setting">自然光线<select id="day" aria-label="自然光线"><option value="sun">云间晴日</option><option value="mist">薄雾</option><option value="amber">斜阳</option></select></label>
+ <label class="setting">移动速度<select id="pace" aria-label="移动速度"><option value="slow">散步</option><option value="walk" selected>快跑</option><option value="fast">冲刺</option></select></label>
+ <label class="setting">行走视野<input id="lens" aria-label="行走视野" type="range" min="49" max="78" step="1" value="62"></label>
+ <label class="setting">移动起伏<input id="sway" type="checkbox" checked></label>
+ <p class="gift">校友赠校作品 · 第一版<br>外景据公开影像推估，室内为代表性设计。未经实地测绘，不能作为校内导航。欢迎向赠送者反馈最熟悉的场景和需要修正的细节。</p>
+ <details><summary>这座校园的依据</summary>
+ <p><a href="https://cqys.cq.cn/archives/5650" target="_blank" rel="noreferrer">明远教学楼</a>　<a href="https://cqys.cq.cn/archives/5658" target="_blank" rel="noreferrer">三乐大礼堂</a>　<a href="https://cqys.cq.cn/archives/5654" target="_blank" rel="noreferrer">艺术大厅</a></p>
+ <p>以重庆市第一实验中学校的公开外景照片、校园示意和航拍为参考。建筑比例、轮廓与景观经过推估，未经实地测绘。教室、场馆和门后的连接为独立设计，代表不同空间的体验，不对应真实室号、平面或通行路线。</p>
+ <p><a href="https://cqys.cq.cn/archives/1" target="_blank" rel="noreferrer">学校简介</a>　<a href="https://cqys.cq.cn/archives/3528" target="_blank" rel="noreferrer">校园风貌</a>　<a href="https://www.sohu.com/a/581959224_362042" target="_blank" rel="noreferrer">公开图集</a>　<a href="https://cqys.cq.cn/archives/1717" target="_blank" rel="noreferrer">游泳馆</a>　<a href="https://cqys.cq.cn/archives/2838" target="_blank" rel="noreferrer">未来教室</a>　<a href="https://cq.people.com.cn/n2/2022/1028/c404778-40173364.html" target="_blank" rel="noreferrer">缙麓图书馆</a>　<a href="https://polyhaven.com/en/license" target="_blank" rel="noreferrer">CC0 扫描材质与天空</a></p>
+ </details>
+</div></dialog>
+<script type="module" src="./campus-SPWMOUAB.js"></script>
+<script>
+window.addEventListener('error',event=>{
+ const el=document.querySelector('#loading:not(.hidden)');if(!el)return;
+ document.querySelector('#progress').textContent='请使用支持 WebGL 2 的系统浏览器，或重新载入';
+ document.querySelector('#retry').hidden=false;
+},true);
+window.addEventListener('unhandledrejection',()=>{if(document.querySelector('#loading:not(.hidden)'))document.querySelector('#retry').hidden=false})
+</script>
+</body></html>
